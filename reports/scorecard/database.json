@@ -246,11 +246,17 @@
         }
       },
       "amqpprox": {
-        "previous": [],
+        "previous": [
+          {
+            "score": 5.4,
+            "date": "2024-03-19",
+            "commit": "5b4f0521c1cafed640c56eaee6a2612641a07e01"
+          }
+        ],
         "current": {
-          "score": 5.4,
-          "date": "2024-03-19",
-          "commit": "5b4f0521c1cafed640c56eaee6a2612641a07e01"
+          "score": 8.1,
+          "date": "2026-11-25T09:39:13Z",
+          "commit": "10b3233f89a1d511a746db8e61371f76ec9be887"
         }
       },
       "record-tuple-polyfill": {
@@ -361,12 +367,17 @@
             "score": 5.2,
             "date": "2026-04-20",
             "commit": "fdb70968b886d341de2ea9300058ab308186717f"
+          },
+          {
+            "score": 4.2,
+            "date": "2026-08-10",
+            "commit": "6f2fec60743f13d2235345b09ffc4f797d617bd9"
           }
         ],
         "current": {
-          "score": 4.2,
-          "date": "2026-08-10",
-          "commit": "6f2fec60743f13d2235345b09ffc4f797d617bd9"
+          "score": 5,
+          "date": "2026-11-23",
+          "commit": "e2023f2d911e40c038d85f784d11766b8469924c"
         }
       },
       "attrs-strict": {
@@ -467,12 +478,17 @@
             "score": 5.2,
             "date": "2025-11-17",
             "commit": "55125fedb47f3790a9a22f24080317d999ad6a5e"
+          },
+          {
+            "score": 5.9,
+            "date": "2026-08-10",
+            "commit": "f0327e7e65035cf4936f1e5c7ebedc8dacd4d1b4"
           }
         ],
         "current": {
-          "score": 5.9,
-          "date": "2026-08-10",
-          "commit": "f0327e7e65035cf4936f1e5c7ebedc8dacd4d1b4"
+          "score": 5.6,
+          "date": "2026-11-23",
+          "commit": "50aeb8342f27345f008cc906e04b0984302b11a0"
         }
       },
       "memray": {
@@ -530,12 +546,17 @@
             "score": 4.6,
             "date": "2025-04-25T13:14:54Z",
             "commit": "6bd96c17d98a7084305b008d081bb053e17fbee7"
+          },
+          {
+            "score": 6.8,
+            "date": "2026-08-13T04:57:29Z",
+            "commit": "4b96861dafb0006019a08403a092a75fddc554c9"
           }
         ],
         "current": {
-          "score": 6.8,
-          "date": "2026-08-13T04:57:29Z",
-          "commit": "4b96861dafb0006019a08403a092a75fddc554c9"
+          "score": 6.7,
+          "date": "2026-11-26T04:23:38Z",
+          "commit": "154b4fbe71f12a79274110e7f99b6a6fa599c653"
         }
       },
       "oss-template": {
@@ -665,11 +686,41 @@
         }
       },
       "causal-ts": {
+        "previous": [
+          {
+            "score": 6.5,
+            "date": "2026-08-15T02:00:04Z",
+            "commit": "38516aef2388bcd19c156c9daecd0d7f656a9b39"
+          }
+        ],
+        "current": {
+          "score": 7.8,
+          "date": "2026-11-28T22:08:20Z",
+          "commit": "131eb3063358d969254a84bd52016c83da5d05e6"
+        }
+      },
+      "blazingmq-sdk-python": {
         "previous": [],
         "current": {
-          "score": 6.5,
-          "date": "2026-08-15T02:00:04Z",
-          "commit": "38516aef2388bcd19c156c9daecd0d7f656a9b39"
+          "score": 8.9,
+          "date": "2026-11-10T18:29:45Z",
+          "commit": "cffa781cb49484d2c7991e014144b6032fb74bd4"
+        }
+      },
+      "blazingmq-sdk-java": {
+        "previous": [],
+        "current": {
+          "score": 9.6,
+          "date": "2026-11-28T01:35:42Z",
+          "commit": "e1b42f227e1709dbad10a71a0f5f45ac098c1015"
+        }
+      },
+      "blazingmq": {
+        "previous": [],
+        "current": {
+          "score": 9.5,
+          "date": "2026-11-28T01:31:33Z",
+          "commit": "129f3536c432ef5c5d8985d7e7417b64b8014ab3"
         }
       }
     }
